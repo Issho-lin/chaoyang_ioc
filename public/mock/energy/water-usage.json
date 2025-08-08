@@ -1,0 +1,25 @@
+{
+  "title": "2024用水量",
+  "data": [
+    {
+      "enterpriseName": "A企业",
+      "usage": 2300,
+      "unit": "吨"
+    },
+    {
+      "enterpriseName": "B企业",
+      "usage": 3200,
+      "unit": "吨"
+    },
+    {
+      "enterpriseName": "C企业",
+      "usage": 4500,
+      "unit": "吨"
+    },
+    {
+      "enterpriseName": "D企业",
+      "usage": 5500,
+      "unit": "吨"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "deviceName": "冷水机组",
+    "status": "离线",
+    "alarmCount": 2,
+    "icon": "lengshuijizu.svg"
+  },
+  {
+    "deviceName": "冷水水泵",
+    "status": "离线",
+    "alarmCount": 2,
+    "icon": "lengshuibeng.svg"
+  },
+  {
+    "deviceName": "冷水机组",
+    "status": "离线",
+    "alarmCount": 2,
+    "icon": "lengshuijizu.svg"
+  },
+  {
+    "deviceName": "冷水水泵",
+    "status": "离线",
+    "alarmCount": 2,
+    "icon": "lengshuibeng.svg"
+  },
+  {
+    "deviceName": "冷水机组",
+    "status": "离线",
+    "alarmCount": 2,
+    "icon": "lengshuijizu.svg"
+  },
+  {
+    "deviceName": "冷水水泵",
+    "status": "离线",
+    "alarmCount": 2,
+    "icon": "lengshuibeng.svg"
+  }
+]

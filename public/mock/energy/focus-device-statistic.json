@@ -1,0 +1,86 @@
+[
+  {
+    "deviceName": "空调机组",
+    "totalUsage": 36000,
+    "monthUsage": 3000,
+    "unit": "kw.h",
+    "icon": "kongtiaojizu.svg"
+  },
+  {
+    "deviceName": "冷水机组",
+    "totalUsage": 27600,
+    "monthUsage": 2300,
+    "unit": "kw.h",
+    "icon": "lengshuijizu.svg"
+  },
+  {
+    "deviceName": "空调末端",
+    "totalUsage": 38400,
+    "monthUsage": 3200,
+    "unit": "kw.h",
+    "icon": "kongtiaomoduan.svg"
+  },
+  {
+    "deviceName": "冷水水泵",
+    "totalUsage": 30720,
+    "monthUsage": 2560,
+    "unit": "kw.h",
+    "icon": "lengshuibeng.svg"
+  },
+  {
+    "deviceName": "空调机组",
+    "totalUsage": 53160,
+    "monthUsage": 4430,
+    "unit": "kw.h",
+    "icon": "kongtiaojizu.svg"
+  },
+  {
+    "deviceName": "冷水机组",
+    "totalUsage": 27960,
+    "monthUsage": 2330,
+    "unit": "kw.h",
+    "icon": "lengshuijizu.svg"
+  },
+  {
+    "deviceName": "空调末端",
+    "totalUsage": 22320,
+    "monthUsage": 1860,
+    "unit": "kw.h",
+    "icon": "kongtiaomoduan.svg"
+  },
+  {
+    "deviceName": "冷水水泵",
+    "totalUsage": 29400,
+    "monthUsage": 2450,
+    "unit": "kw.h",
+    "icon": "lengshuibeng.svg"
+  },
+  {
+    "deviceName": "空调机组",
+    "totalUsage": 23640,
+    "monthUsage": 1970,
+    "unit": "kw.h",
+    "icon": "kongtiaojizu.svg"
+  },
+  {
+    "deviceName": "冷水机组",
+    "totalUsage": 25920,
+    "monthUsage": 2160,
+    "unit": "kw.h",
+    "icon": "lengshuijizu.svg"
+  },
+  {
+    "deviceName": "空调末端",
+    "totalUsage": 33240,
+    "monthUsage": 2770,
+    "unit": "kw.h",
+    "icon": "kongtiaomoduan.svg"
+  },
+  {
+    "deviceName": "冷水水泵",
+    "totalUsage": 23880,
+    "monthUsage": 1990,
+    "unit": "kw.h",
+    "icon": "lengshuibeng.svg"
+  }
+]

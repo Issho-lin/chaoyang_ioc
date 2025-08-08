@@ -1,0 +1,34 @@
+{
+  "statistics": [
+    {
+      "name": "告警总数",
+      "value": 11
+    },
+    {
+      "name": "已消警",
+      "value": 10
+    },
+    {
+      "name": "未消警",
+      "value": 1
+    }
+  ],
+  "alarmType": [
+    {
+      "name": "A类型",
+      "value": 2
+    },
+    {
+      "name": "B类型",
+      "value": 2
+    },
+    {
+      "name": "C类型",
+      "value": 3
+    },
+    {
+      "name": "D类型",
+      "value": 4
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.shadow-even {
+  box-shadow: 0px 0px 8px 2px rgba(255, 255, 255, 0.8);
+}
+
+.linear-text {
+  background: linear-gradient(0deg, #FFFFFF 0.4150390625%, #89BAF5 100%);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+.menu-item:hover .linear-text {
+  background: linear-gradient(0deg, #FFFFFF 0.4150390625%, #F5EC89 100%);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+.scroll-bar-0 {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  
+}
+.scroll-bar-0::-webkit-scrollbar {
+  display: none;
+}
+
+.name-linear {
+  background: linear-gradient(0deg, #A3EAFF 0%, #FFFFFF 100%);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+.energy-title-linear {
+  background: linear-gradient(0deg, #55A1DC 0%, #F7FDFF 100%);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+@font-face {
+  font-family: 'YouSheBiaoTiHei';
+  src: url('/font/YouSheBiaoTiHei.ttf');
+}
+
+.swiper-pagination-bullet {
+  background-color: #327cbe !important;
+}

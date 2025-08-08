@@ -1,0 +1,43 @@
+{
+  "statistics": [
+    {
+      "name": "楼宇数量",
+      "value": 5
+    },
+    {
+      "name": "房间数量",
+      "value": 50
+    },
+    {
+      "name": "入驻企业数量",
+      "value": 5
+    },
+    {
+      "name": "空置率",
+      "value": 50,
+      "unit": "%"
+    }
+  ],
+  "buildingList": [
+    {
+      "buildingName": "A栋",
+      "floorNum": 5,
+      "enterpriseNum": 2
+    },
+    {
+      "buildingName": "B栋",
+      "floorNum": 6,
+      "enterpriseNum": 3
+    },
+    {
+      "buildingName": "C栋",
+      "floorNum": 6,
+      "enterpriseNum": 4
+    },
+    {
+      "buildingName": "D栋",
+      "floorNum": 6,
+      "enterpriseNum": 3
+    }
+  ]
+}

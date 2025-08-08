@@ -1,0 +1,56 @@
+{
+  "day": [
+    {
+      "name": "A类型",
+      "value": 2
+    },
+    {
+      "name": "B类型",
+      "value": 2
+    },
+    {
+      "name": "C类型",
+      "value": 3
+    },
+    {
+      "name": "D类型",
+      "value": 4
+    }
+  ],
+  "month": [
+    {
+      "name": "A类型",
+      "value": 10
+    },
+    {
+      "name": "B类型",
+      "value": 12
+    },
+    {
+      "name": "C类型",
+      "value": 15
+    },
+    {
+      "name": "D类型",
+      "value": 20
+    }
+  ],
+  "year": [
+    {
+      "name": "A类型",
+      "value": 100
+    },
+    {
+      "name": "B类型",
+      "value": 120
+    },
+    {
+      "name": "C类型",
+      "value": 150
+    },
+    {
+      "name": "D类型",
+      "value": 200
+    }
+  ]
+}

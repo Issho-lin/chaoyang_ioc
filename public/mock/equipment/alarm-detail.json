@@ -1,0 +1,84 @@
+{
+  "statistic": [
+    {
+      "name": "告警总数",
+      "value": 4
+    },
+    {
+      "name": "已消警",
+      "value": 3
+    },
+    {
+      "name": "未消警",
+      "value": 1
+    }
+  ],
+  "list": [
+    {
+      "alarmTime": "2025-3-27",
+      "alarmLevel": "严重",
+      "alarmContent": "设备离线",
+      "alarmStatus": "未消警"
+    },
+    {
+      "alarmTime": "2025-3-27",
+      "alarmLevel": "严重",
+      "alarmContent": "设备离线",
+      "alarmStatus": "未消警"
+    },
+    {
+      "alarmTime": "2025-3-27",
+      "alarmLevel": "严重",
+      "alarmContent": "设备离线",
+      "alarmStatus": "未消警"
+    },
+    {
+      "alarmTime": "2025-3-27",
+      "alarmLevel": "严重",
+      "alarmContent": "设备离线",
+      "alarmStatus": "未消警"
+    },
+    {
+      "alarmTime": "2025-3-27",
+      "alarmLevel": "严重",
+      "alarmContent": "设备离线",
+      "alarmStatus": "未消警"
+    },
+    {
+      "alarmTime": "2025-3-27",
+      "alarmLevel": "严重",
+      "alarmContent": "设备告警",
+      "alarmStatus": "未消警"
+    },
+    {
+      "alarmTime": "2025-3-27",
+      "alarmLevel": "严重",
+      "alarmContent": "设备离线",
+      "alarmStatus": "未消警"
+    },
+    {
+      "alarmTime": "2025-3-27",
+      "alarmLevel": "一般",
+      "alarmContent": "设备离线",
+      "alarmStatus": "未消警"
+    },
+    {
+      "alarmTime": "2025-3-27",
+      "alarmLevel": "严重",
+      "alarmContent": "设备离线",
+      "alarmStatus": "未消警"
+    },
+    {
+      "alarmTime": "2025-3-27",
+      "alarmLevel": "严重",
+      "alarmContent": "设备离线",
+      "alarmStatus": "未消警"
+    },
+    {
+      "alarmTime": "2025-3-27",
+      "alarmLevel": "严重",
+      "alarmContent": "设备离线",
+      "alarmStatus": "未消警"
+    }
+  ]
+}

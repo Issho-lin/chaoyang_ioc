@@ -1,0 +1,25 @@
+{
+  "title": "2024用电量",
+  "data": [
+    {
+      "enterpriseName": "A企业",
+      "usage": 2300,
+      "unit": "kw.h"
+    },
+    {
+      "enterpriseName": "B企业",
+      "usage": 3200,
+      "unit": "kw.h"
+    },
+    {
+      "enterpriseName": "C企业",
+      "usage": 4500,
+      "unit": "kw.h"
+    },
+    {
+      "enterpriseName": "D企业",
+      "usage": 5500,
+      "unit": "kw.h"
+    }
+  ]
+}

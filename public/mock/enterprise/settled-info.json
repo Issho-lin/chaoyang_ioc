@@ -1,0 +1,62 @@
+[
+  {
+    "buildingName": "A栋",
+    "enterpriseName": "汕头市佳美针织服装有限公司",
+    "unitName": "A单元",
+    "isProduction": "是"
+  },
+  {
+    "buildingName": "A栋",
+    "enterpriseName": "汕头市四海纺织有限公司",
+    "unitName": "B单元",
+    "isProduction": "是"
+  },
+  {
+    "buildingName": "B栋",
+    "enterpriseName": "汕头市兴业染整厂",
+    "unitName": "A单元",
+    "isProduction": "是"
+  },
+  {
+    "buildingName": "B栋",
+    "enterpriseName": "汕头市潮阳区恒丰泰实业有限公司",
+    "unitName": "C单元",
+    "isProduction": "是"
+  },
+  {
+    "buildingName": "C栋",
+    "enterpriseName": "汕头市潮阳区谷饶茂兴洗染厂",
+    "unitName": "B单元",
+    "isProduction": "是"
+  },
+  {
+    "buildingName": "D栋",
+    "enterpriseName": "汕头市广盛制衣洗水有限公司",
+    "unitName": "A单元",
+    "isProduction": "是"
+  },
+  {
+    "buildingName": "E栋",
+    "enterpriseName": "汕头裕联发实业有限公司",
+    "unitName": "C单元",
+    "isProduction": "是"
+  },
+  {
+    "buildingName": "F栋",
+    "enterpriseName": "汕头市新兴雅针织实业有限公司",
+    "unitName": "C单元",
+    "isProduction": "是"
+  },
+  {
+    "buildingName": "F栋",
+    "enterpriseName": "汕头市广兴雅实业有限公司",
+    "unitName": "C单元",
+    "isProduction": "是"
+  },
+  {
+    "buildingName": "F栋",
+    "enterpriseName": "汕头市潮阳区华联洗染有限公司",
+    "unitName": "C单元",
+    "isProduction": "是"
+  }
+]

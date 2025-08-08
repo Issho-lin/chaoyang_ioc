@@ -1,0 +1,343 @@
+{
+  "day": [
+    {
+      "x": "00:00",
+      "total": 75,
+      "finished": 50
+    },
+    {
+      "x": "01:00",
+      "total": 82,
+      "finished": 65
+    },
+    {
+      "x": "02:00",
+      "total": 68,
+      "finished": 48
+    },
+    {
+      "x": "03:00",
+      "total": 78,
+      "finished": 55
+    },
+    {
+      "x": "04:00",
+      "total": 85,
+      "finished": 62
+    },
+    {
+      "x": "05:00",
+      "total": 70,
+      "finished": 45
+    },
+    {
+      "x": "06:00",
+      "total": 88,
+      "finished": 70
+    },
+    {
+      "x": "07:00",
+      "total": 72,
+      "finished": 52
+    },
+    {
+      "x": "08:00",
+      "total": 83,
+      "finished": 63
+    },
+    {
+      "x": "09:00",
+      "total": 76,
+      "finished": 58
+    },
+    {
+      "x": "10:00",
+      "total": 81,
+      "finished": 61
+    },
+    {
+      "x": "11:00",
+      "total": 73,
+      "finished": 53
+    },
+    {
+      "x": "12:00",
+      "total": 86,
+      "finished": 66
+    },
+    {
+      "x": "13:00",
+      "total": 77,
+      "finished": 56
+    },
+    {
+      "x": "14:00",
+      "total": 84,
+      "finished": 64
+    },
+    {
+      "x": "15:00",
+      "total": 79,
+      "finished": 57
+    },
+    {
+      "x": "16:00",
+      "total": 87,
+      "finished": 71
+    },
+    {
+      "x": "17:00",
+      "total": 74,
+      "finished": 49
+    },
+    {
+      "x": "18:00",
+      "total": 89,
+      "finished": 60
+    },
+    {
+      "x": "19:00",
+      "total": 71,
+      "finished": 54
+    },
+    {
+      "x": "20:00",
+      "total": 80,
+      "finished": 67
+    },
+    {
+      "x": "21:00",
+      "total": 75,
+      "finished": 59
+    },
+    {
+      "x": "22:00",
+      "total": 82,
+      "finished": 64
+    },
+    {
+      "x": "23:00",
+      "total": 78,
+      "finished": 68
+    }
+  ],
+  "month": [
+    {
+      "x": 1,
+      "total": 250,
+      "finished": 180
+    },
+    {
+      "x": 2,
+      "total": 280,
+      "finished": 200
+    },
+    {
+      "x": 3,
+      "total": 220,
+      "finished": 150
+    },
+    {
+      "x": 4,
+      "total": 260,
+      "finished": 190
+    },
+    {
+      "x": 5,
+      "total": 290,
+      "finished": 210
+    },
+    {
+      "x": 6,
+      "total": 230,
+      "finished": 160
+    },
+    {
+      "x": 7,
+      "total": 270,
+      "finished": 205
+    },
+    {
+      "x": 8,
+      "total": 240,
+      "finished": 170
+    },
+    {
+      "x": 9,
+      "total": 285,
+      "finished": 215
+    },
+    {
+      "x": 10,
+      "total": 255,
+      "finished": 185
+    },
+    {
+      "x": 11,
+      "total": 235,
+      "finished": 165
+    },
+    {
+      "x": 12,
+      "total": 275,
+      "finished": 202
+    },
+    {
+      "x": 13,
+      "total": 250,
+      "finished": 180
+    },
+    {
+      "x": 14,
+      "total": 280,
+      "finished": 200
+    },
+    {
+      "x": 15,
+      "total": 220,
+      "finished": 150
+    },
+    {
+      "x": 16,
+      "total": 260,
+      "finished": 190
+    },
+    {
+      "x": 17,
+      "total": 290,
+      "finished": 210
+    },
+    {
+      "x": 18,
+      "total": 230,
+      "finished": 160
+    },
+    {
+      "x": 19,
+      "total": 270,
+      "finished": 205
+    },
+    {
+      "x": 20,
+      "total": 240,
+      "finished": 170
+    },
+    {
+      "x": 21,
+      "total": 285,
+      "finished": 215
+    },
+    {
+      "x": 22,
+      "total": 255,
+      "finished": 185
+    },
+    {
+      "x": 23,
+      "total": 235,
+      "finished": 165
+    },
+    {
+      "x": 24,
+      "total": 275,
+      "finished": 202
+    },
+    {
+      "x": 25,
+      "total": 250,
+      "finished": 180
+    },
+    {
+      "x": 26,
+      "total": 280,
+      "finished": 200
+    },
+    {
+      "x": 27,
+      "total": 220,
+      "finished": 150
+    },
+    {
+      "x": 28,
+      "total": 260,
+      "finished": 190
+    },
+    {
+      "x": 29,
+      "total": 290,
+      "finished": 210
+    },
+    {
+      "x": 30,
+      "total": 230,
+      "finished": 160
+    },
+    {
+      "x": 31,
+      "total": 270,
+      "finished": 205
+    }
+  ],
+  "year": [
+    {
+      "x": 1,
+      "total": 950,
+      "finished": 700
+    },
+    {
+      "x": 2,
+      "total": 920,
+      "finished": 680
+    },
+    {
+      "x": 3,
+      "total": 980,
+      "finished": 730
+    },
+    {
+      "x": 4,
+      "total": 930,
+      "finished": 690
+    },
+    {
+      "x": 5,
+      "total": 960,
+      "finished": 710
+    },
+    {
+      "x": 6,
+      "total": 910,
+      "finished": 670
+    },
+    {
+      "x": 7,
+      "total": 990,
+      "finished": 740
+    },
+    {
+      "x": 8,
+      "total": 940,
+      "finished": 705
+    },
+    {
+      "x": 9,
+      "total": 970,
+      "finished": 720
+    },
+    {
+      "x": 10,
+      "total": 955,
+      "finished": 715
+    },
+    {
+      "x": 11,
+      "total": 935,
+      "finished": 695
+    },
+    {
+      "x": 12,
+      "total": 985,
+      "finished": 735
+    }
+  ]
+}

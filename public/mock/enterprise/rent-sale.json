@@ -1,0 +1,42 @@
+[
+  {
+    "buildingName": "A栋",
+    "unitName": "A单元",
+    "rentOrSale": "已出售"
+  },
+  {
+    "buildingName": "A栋",
+    "unitName": "B单元",
+    "rentOrSale": "已出租"
+  },
+  {
+    "buildingName": "B栋",
+    "unitName": "A单元",
+    "rentOrSale": "已出租"
+  },
+  {
+    "buildingName": "B栋",
+    "unitName": "C单元",
+    "rentOrSale": "已出售"
+  },
+  {
+    "buildingName": "C栋",
+    "unitName": "B单元",
+    "rentOrSale": "空置"
+  },
+  {
+    "buildingName": "D栋",
+    "unitName": "A单元",
+    "rentOrSale": "已出售"
+  },
+  {
+    "buildingName": "E栋",
+    "unitName": "C单元",
+    "rentOrSale": "已出租"
+  },
+  {
+    "buildingName": "F栋",
+    "unitName": "C单元",
+    "rentOrSale": "已出租"
+  }
+]
